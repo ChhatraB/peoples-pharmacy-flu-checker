@@ -76,7 +76,6 @@ This project was developed locally and deployed to **GitHub Pages** by **Chhatra
 ## 7. Credits & Attribution
 * **Clinical Eligibility Criteria:** Based on official UK NHS Community Pharmacy Seasonal Influenza Vaccination guidelines.
 * **Code & Design:** Written and structured by **Chhatra Baral** (`chhatra.baral@gmail.com`) as original coursework for Unit 2 (Interactive Frontend Development).
-## 8. Reflection & Evaluation
 
 ## 8. Reflection & Evaluation
 
