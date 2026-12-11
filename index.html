@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>People's Pharmacy - NHS Flu Vaccine Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Info Bar (Matches Project 1) -->
+    <div class="top-bar">
+        <div class="container top-bar-flex">
+            <span>348 Oxford Street, London W1C 1NB | Mon–Sat: 8:00 AM – 9:00 PM | Sun: 11:00 AM – 5:00 PM</span>
+            <span>Tel: 020 7946 0123</span>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="main-nav">
+        <div class="container nav-flex">
+            <div class="brand">PEOPLE'S PHARMACY</div>
+            <nav aria-label="Primary Navigation">
+                <ul class="nav-links">
+                    <li><a href="#checker-section" class="active">Flu Eligibility Checker</a></li>
+                    <li><a href="#nhs-info-section">Eligible Conditions</a></li>
+                    <li><a href="#visit-section">Walk-In Info</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="nhs-hero">
+        <div class="container">
+            <span class="badge">NHS Community Vaccination Service</span>
+            <h1>Free NHS Flu Vaccine Eligibility &amp; Walk-In Checker</h1>
+            <p>Flu can lead to higher risk of hospitalisation. Answer two quick questions below to check your eligibility and generate a fast-track walk-in pass.</p>
+        </div>
+    </section>
+
+    <main class="container">
+
+        <!-- Interactive Checker Form -->
+        <div id="checker-section">
+            <section class="card">
+                <h2>Step 1: Select Age Group</h2>
+                <label for="age-group">Choose the patient's age bracket:</label>
+                <select id="age-group">
+                    <option value="">-- Please select an age group --</option>
+                    <option value="65plus">65 years old or over</option>
+                    <option value="18to64">18 to 64 years old</option>
+                    <option value="under18">Under 18 years old</option>
+                </select>
+                <p id="age-error" class="error hidden" role="alert">Please select an age group before checking eligibility.</p>
+            </section>
+
+            <section class="card" id="nhs-info-section">
+                <h2>Step 2: Do you or someone you know have any of these conditions?</h2>
+                <p class="subtitle">Tick all conditions that apply (leave blank if none apply):</p>
+
+                <div class="checkbox-list">
+                    <label><input type="checkbox" class="condition" value="Asthma, COPD or cystic fibrosis"> Asthma, COPD or cystic fibrosis</label>
+                    <label><input type="checkbox" class="condition" value="Heart disease or heart failure"> Heart disease or heart failure</label>
+                    <label><input type="checkbox" class="condition" value="Chronic kidney disease"> Chronic kidney disease</label>
+                    <label><input type="checkbox" class="condition" value="Liver disease"> Liver disease</label>
+                    <label><input type="checkbox" class="condition" value="Diabetes or Addison's disease"> Diabetes or Addison's disease</label>
+                    <label><input type="checkbox" class="condition" value="A weakened immune system"> A weakened immune system</label>
+                    <label><input type="checkbox" class="condition" value="Parkinson's, MS or a nerve condition"> Parkinson's, MS or a nerve condition</label>
+                    <label><input type="checkbox" class="condition" value="A spleen problem or sickle cell"> A spleen problem or sickle cell</label>
+                    <label><input type="checkbox" class="condition" value="A BMI of 40 or above"> A BMI of 40 or above</label>
+                    <label><input type="checkbox" class="condition" value="Pregnancy"> Currently pregnant</label>
+                </div>
+
+                <div class="button-group">
+                    <button type="button" id="check-btn" class="btn-primary">Check Eligibility</button>
+                    <button type="button" id="reset-btn" class="btn-secondary">Reset Form</button>
+                </div>
+            </section>
+        </div>
+
+        <!-- Dynamic Eligibility Result & Walk-In Pass Generator -->
+        <section id="result-box" class="card hidden" aria-live="polite">
+            <h2 id="result-title"></h2>
+            <p id="result-text"></p>
+            <ul id="selected-reasons"></ul>
+
+            <!-- Walk-In Pass Generator Box (Unlocks for Walk-In Patients) -->
+            <div id="pass-generator" class="pass-box hidden">
+                <h3>Generate Your Walk-In Pharmacy Pass</h3>
+                <p>No GP appointment needed. Enter your first name and preferred walk-in window to show at the pharmacy counter:</p>
+
+                <div class="pass-inputs">
+                    <div>
+                        <label for="patient-name">Patient First Name:</label>
+                        <input type="text" id="patient-name" placeholder="e.g., Sam">
+                    </div>
+                    <div>
+                        <label for="visit-time">Preferred Walk-In Window:</label>
+                        <select id="visit-time">
+                            <option value="Morning (8:00 AM – 12:00 PM)">Morning (8:00 AM – 12:00 PM)</option>
+                            <option value="Afternoon (12:00 PM – 5:00 PM)">Afternoon (12:00 PM – 5:00 PM)</option>
+                            <option value="Evening (5:00 PM – 9:00 PM)">Evening (5:00 PM – 9:00 PM)</option>
+                        </select>
+                    </div>
+                </div>
+                <p id="name-error" class="error hidden" role="alert">Please enter a first name to generate your walk-in pass.</p>
+                <button type="button" id="generate-pass-btn" class="btn-nhs">Generate Walk-In Pass</button>
+
+                <!-- Final Digital Pass Ticket -->
+                <div id="digital-ticket" class="ticket hidden">
+                    <div class="ticket-header">PEOPLE'S PHARMACY — WALK-IN VACCINATION PASS</div>
+                    <p><strong>Patient Name:</strong> <span id="ticket-name"></span></p>
+                    <p><strong>Service Type:</strong> <span id="ticket-service"></span></p>
+                    <p><strong>Preferred Window:</strong> <span id="ticket-time"></span></p>
+                    <p><strong>Reference Code:</strong> <span id="ticket-code" class="ref-code"></span></p>
+                    <p class="ticket-note">Present this reference at 348 Oxford Street, London W1C 1NB. Private consultation room available.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Walk-In Location & Hours Info -->
+        <section id="visit-section" class="card">
+            <h2>Visit People's Pharmacy</h2>
+            <p><strong>Address:</strong> 348 Oxford Street, Marylebone, London W1C 1NB (2 mins from Oxford Circus Tube)</p>
+            <p><strong>Walk-In Hours:</strong> Monday – Saturday: 8:00 AM – 9:00 PM | Sunday: 11:00 AM – 5:00 PM</p>
+        </section>
+
+    </main>
+
+    <!-- Footer (Matches Project 1) -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 People's Pharmacy (Oxford Street, London). Interactive Frontend Development Project 2.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
