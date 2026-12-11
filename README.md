@@ -76,3 +76,14 @@ This project was developed locally and deployed to **GitHub Pages** by **Chhatra
 ## 7. Credits & Attribution
 * **Clinical Eligibility Criteria:** Based on official UK NHS Community Pharmacy Seasonal Influenza Vaccination guidelines.
 * **Code & Design:** Written and structured by **Chhatra Baral** (`chhatra.baral@gmail.com`) as original coursework for Unit 2 (Interactive Frontend Development).
+## 8. Reflection & Evaluation
+
+## 8. Reflection & Evaluation
+
+This project enabled me to apply HTML5, CSS3 and JavaScript to create a fully interactive healthcare-focused web application. Through the project, I strengthened my understanding of DOM manipulation, event handling, form validation and responsive design.
+
+One challenge was implementing eligibility logic that correctly handled multiple user pathways while maintaining an accessible user experience. This was addressed through clear conditional statements and dynamic content updates.
+
+In the future I would enhance the application by introducing Local Storage, automated testing, improved accessibility testing and integration with online appointment booking services.
+
+Overall, the project successfully demonstrates the interactive frontend development skills required within Unit 2 and provides a practical solution for NHS flu vaccination eligibility checking.
