@@ -1,12 +1,13 @@
 # People's Pharmacy — NHS Flu Vaccine Eligibility & Walk-In Checker
 
 **Author / Student:** Chhatra Baral  
-**Contact Email:** chhatra.baral@gmail.com  
+**Contact Email:** [chhatra.baral@gmail.com](mailto:chhatra.baral@gmail.com)  
 **Qualification:** Gateway Qualifications Level 5 Diploma in Web Application Development  
-**Unit:** Unit 2 — Interactive Frontend Development (`K/617/9938`)  
-**Live Deployment:** `https://chhatrab.github.io/peoples-pharmacy-flu-checker/`  
-**GitHub Repository:** `https://github.com/chhatrab/peoples-pharmacy-flu-checker` 
----
+**Unit:** Unit 2 — Interactive Frontend Development (K/617/9938)  
+**Live Deployment:** [https://chhatrab.github.io/peoples-pharmacy-flu-checker/](https://chhatrab.github.io/peoples-pharmacy-flu-checker/)  
+**GitHub Repository:** [https://github.com/ChhatraB/peoples-pharmacy-flu-checker](https://github.com/ChhatraB/peoples-pharmacy-flu-checker)  
+
+
 
 ## 1. Project Overview & Purpose
 This interactive web application extends the **People's Pharmacy** digital presence created in Project 1 by providing patients with a real-time **NHS Flu Vaccine Eligibility & Walk-In Pass Checker**. 
