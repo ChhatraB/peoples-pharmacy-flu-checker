@@ -4,9 +4,8 @@
 **Contact Email:** chhatra.baral@gmail.com  
 **Qualification:** Gateway Qualifications Level 5 Diploma in Web Application Development  
 **Unit:** Unit 2 — Interactive Frontend Development (`K/617/9938`)  
-**Live Deployment:** `https://chhatrab.github.io/peoples-pharmacy-flu-checker/` *(Update with your exact GitHub Pages URL)*  
-**GitHub Repository:** `https://github.com/chhatrab/peoples-pharmacy-flu-checker` *(Update with your exact repository URL)*
-
+**Live Deployment:** `https://chhatrab.github.io/peoples-pharmacy-flu-checker/`  
+**GitHub Repository:** `https://github.com/chhatrab/peoples-pharmacy-flu-checker` 
 ---
 
 ## 1. Project Overview & Purpose
